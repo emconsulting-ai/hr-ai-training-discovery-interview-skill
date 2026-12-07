@@ -1,0 +1,36 @@
+{
+  "titulo": "Roteiro de entrevista — IA e pessoas",
+  "subtitulo": "Como as empresas preparam as pessoas para usar IA com segurança",
+  "duracao": "25 min",
+  "objetivo_interno": "Entender maturidade de uso de IA, cuidados com dados, treinamento existente e processo de decisão, para identificar oportunidades de treinamento, mentoria ou parceria. Não mencionar oferta comercial durante a entrevista.",
+  "instrucoes": [
+    "Siga a ordem dos blocos; use sondagens só se a resposta for vaga.",
+    "Anote frases literais curtas que ilustrem dores ou desejos.",
+    "Se o tempo apertar, priorize as perguntas 2, 4, 7 e 9."
+  ],
+  "abertura": "Estou conversando com profissionais de RH para entender como as empresas estão preparando as pessoas para usar IA no dia a dia. Não há resposta certa. Posso anotar? As respostas serão consolidadas sem identificar você ou sua empresa.",
+  "blocos": [
+    {"nome": "Bloco 1 — Contexto da empresa", "perguntas": [
+      {"pergunta": "Me conte um pouco da empresa: ramo de atuação, porte e como o RH está organizado.", "sondagens": ["Quantas pessoas no time de RH/T&D? Há universidade corporativa?"]},
+      {"pergunta": "A empresa costuma contratar treinamentos de fora, oferece treinamentos ou consultoria para outras empresas, ou as duas coisas?", "sondagens": ["Que tipo de treinamento vocês mais contratam/oferecem hoje?"]}
+    ]},
+    {"nome": "Bloco 2 — IA no dia a dia", "perguntas": [
+      {"pergunta": "Como as pessoas da empresa usam ferramentas de IA hoje, oficialmente ou por conta própria?", "sondagens": ["Há ferramentas liberadas pela empresa? Alguma área usa mais?"]},
+      {"pergunta": "Existe alguma orientação, política ou regra sobre o que pode e o que não pode ser colocado nessas ferramentas?", "sondagens": ["Quem escreveu? Como foi comunicada? As pessoas conhecem?"]}
+    ]},
+    {"nome": "Bloco 3 — Riscos e cuidados", "perguntas": [
+      {"pergunta": "Que preocupações aparecem quando o assunto é IA: dados de clientes, informações confidenciais, erros nas respostas, outra coisa?", "sondagens": ["Já aconteceu algum caso concreto que acendeu um alerta?"]},
+      {"pergunta": "Na sua visão, as pessoas sabem identificar quando uma informação não deveria ir para uma IA?", "sondagens": ["Como vocês percebem isso? Há diferença entre áreas ou níveis?"]}
+    ]},
+    {"nome": "Bloco 4 — Treinamento atual", "perguntas": [
+      {"pergunta": "O que a empresa já fez para preparar as pessoas para usar IA? (cursos, trilhas, palestras, comunicados)", "sondagens": ["Qual foi a adesão? O que funcionou e o que não funcionou?"]},
+      {"pergunta": "Se fosse desenhar a capacitação ideal em IA para a empresa, o que ela teria?", "sondagens": ["Formato, duração, público: liderança, todos ou áreas específicas?"]}
+    ]},
+    {"nome": "Bloco 5 — Decisão", "perguntas": [
+      {"pergunta": "Quando a empresa decide investir em um treinamento desse tipo, quem participa da decisão e como costuma ser o processo?", "sondagens": ["RH decide sozinho ou com TI, Segurança, Jurídico, diretoria? Há ciclo de orçamento?"]},
+      {"pergunta": "Tem mais alguma coisa sobre IA e pessoas que eu deveria ter perguntado e não perguntei?", "linhas": 4}
+    ]}
+  ],
+  "fechamento": "Obrigado! Quando eu consolidar as conversas, posso te enviar um resumo com o que outras empresas estão fazendo?",
+  "rodape": "Seu Nome · Cargo, Sua Empresa"
+}
